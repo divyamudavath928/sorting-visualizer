@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black; /* page background */
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  margin: 20px;
+}
+
+#controls {
+  margin: 20px;
+}
+
+#bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 80vh;
+  width: 100%;
+}
+
+.bar {
+  margin: 6px; /* more space between bars */
+  background: steelblue;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.bar.active {
+  background: orange;
+}
+.bar.sorted {
+  background: green;
+}
